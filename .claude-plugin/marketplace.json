@@ -1,0 +1,29 @@
+{
+  "name": "aswaar-market",
+  "owner": {
+    "name": "Aswaar Al-Mosul"
+  },
+  "metadata": {
+    "description": "سوق إضافات Claude الخاص بشركة أسوار الموصل"
+  },
+  "plugins": [
+    {
+      "name": "humanizer",
+      "description": "يشيل علامات الذكاء الاصطناعي من النصوص",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer",
+        "sha": "a32f24407364c74c812b43c15926d638bee1e072"
+      }
+    },
+    {
+      "name": "superpowers",
+      "description": "يخلي Claude يخطط ويختبر قبل ما يكتب الكود",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      }
+    }
+  ]
+}
