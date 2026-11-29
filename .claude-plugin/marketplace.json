@@ -1,29 +1,11 @@
 {
   "name": "aswaar-market",
-  "owner": {
-    "name": "Aswaar Al-Mosul"
-  },
-  "metadata": {
-    "description": "سوق إضافات Claude الخاص بشركة أسوار الموصل"
-  },
+  "owner": { "name": "Aswaar Al-Mosul" },
+  "metadata": { "description": "سوق إضافات Claude الخاص بشركة أسوار الموصل" },
   "plugins": [
-    {
-      "name": "humanizer",
-      "description": "يشيل علامات الذكاء الاصطناعي من النصوص",
-      "source": {
-        "source": "github",
-        "repo": "blader/humanizer",
-        "sha": "a32f24407364c74c812b43c15926d638bee1e072"
-      }
-    },
-    {
-      "name": "superpowers",
-      "description": "يخلي Claude يخطط ويختبر قبل ما يكتب الكود",
-      "source": {
-        "source": "github",
-        "repo": "obra/superpowers",
-        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
-      }
-    }
+    { "name": "humanizer", "description": "يشيل علامات الذكاء الاصطناعي من النصوص", "source": { "source": "github", "repo": "blader/humanizer", "sha": "a32f24407364c74c812b43c15926d638bee1e072" } },
+    { "name": "superpowers", "description": "يخلي Claude يخطط ويختبر قبل ما يكتب الكود", "source": { "source": "github", "repo": "obra/superpowers", "sha": "22f0b463e7a5e579904dd6211a520321035526f7" } },
+    { "name": "claude-seo", "description": "فحص وتحسين السيو للمواقع (يشمل موقع الشركة)", "source": { "source": "github", "repo": "AgriciDaniel/claude-seo", "sha": "5d7d85ef32ade08dd4265cb678af8357ca6e6098" } },
+    { "name": "taste-skill", "description": "يخلي تصاميم المواقع احترافية ونظيفة", "source": { "source": "github", "repo": "Leonxlnx/taste-skill", "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0" } }
   ]
 }
