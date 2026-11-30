@@ -7,6 +7,8 @@
     { "name": "superpowers", "description": "يخلي Claude يخطط ويختبر قبل ما يكتب الكود", "source": { "source": "github", "repo": "obra/superpowers", "sha": "22f0b463e7a5e579904dd6211a520321035526f7" } },
     { "name": "claude-seo", "description": "فحص وتحسين السيو للمواقع (يشمل موقع الشركة)", "source": { "source": "github", "repo": "AgriciDaniel/claude-seo", "sha": "5d7d85ef32ade08dd4265cb678af8357ca6e6098" } },
     { "name": "taste-skill", "description": "يخلي تصاميم المواقع احترافية ونظيفة", "strict": false, "skills": ["./skills/taste-skill"], "source": { "source": "github", "repo": "Leonxlnx/taste-skill", "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0" } },
-    { "name": "claude-code-setup", "description": "يفحص مشروعك ويقترح أتمتة مناسبة (رسمية من Anthropic، قراءة فقط)", "source": { "source": "git-subdir", "url": "anthropics/claude-plugins-official", "path": "plugins/claude-code-setup", "sha": "0fbfda5a91f4adc311daca25acc99132f40f0b6e" } }
+    { "name": "claude-code-setup", "description": "يفحص مشروعك ويقترح أتمتة مناسبة (رسمية من Anthropic، قراءة فقط)", "source": { "source": "git-subdir", "url": "anthropics/claude-plugins-official", "path": "plugins/claude-code-setup", "sha": "0fbfda5a91f4adc311daca25acc99132f40f0b6e" } },
+    { "name": "founder-skill", "description": "11 مهارات تختبر فكرة المشروع قبل الإطلاق (مجلس إدارة، مالية، تسعير، تسويق)", "source": { "source": "github", "repo": "Jakeschincariol/founder-skill", "sha": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d" } },
+    { "name": "napkin", "description": "Claude يسجل أخطاءه وتصحيحاتك بملف ويقرأه كل جلسة", "strict": false, "skills": ["./"], "source": { "source": "github", "repo": "blader/napkin", "sha": "27fa60a895de4383b26a539136bc983155cb979c" } }
   ]
 }
